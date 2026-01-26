@@ -1,4 +1,4 @@
-# Not Everyone Wins with LLMs: Behavioral Patterns and Pedagogical Implications in AI-assisted Data Analysis [(Arxiv)](http://arxiv.org/abs/2509.21890)
+# Not Everyone Wins with LLMs: Behavioral Patterns and Pedagogical Implications in AI-assisted Data Analysis [(Arxiv)](http://arxiv.org/abs/2509.21890) [(Paper at CHI'26)](https://doi.org/10.1145/3772318.3791283)
 
 ![Google Colab notebook environment with embedded Gemini assistant.](colab_gemini.png)
 
@@ -42,9 +42,9 @@ Data processing and analysis pipeline for the study:
 
 
 ## Citation:
-Qianou Ma, Kenneth Koedinger, and Tongshuang Wu. 2025. Not Everyone Wins with LLMs: Behavioral Patterns and Pedagogical Implications in AI-assisted Data Analysis.
+Qianou Ma, Kenneth R Koedinger, and Tongshuang Wu. 2026. Not Everyone Wins with LLMs: Behavioral Patterns and Pedagogical Implications for AI Literacy in Programmatic Data Science. In Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems (CHI ’26), April 13–17, 2026, Barcelona, Spain. ACM, New York, NY, USA, 23 pages. https://doi.org/10.1145/3772318.3791283
 ```
-@misc{ma2025promptsreflectiondesigningreflective,
+@misc{ma2025dspm,
       title={Not Everyone Wins with LLMs: Behavioral Patterns and Pedagogical Implications in AI-assisted Data Analysis}, 
       author={Qianou Ma and Kenneth Koedinger and Tongshuang Wu},
       year={2025},
